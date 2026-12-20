@@ -604,6 +604,10 @@ choice BOARD_TYPE
     config BOARD_TYPE_WAVESHARE_ESP32_S3_TOUCH_AMOLED_2_16
         bool "Waveshare ESP32-S3-Touch-AMOLED-2.16"
         depends on IDF_TARGET_ESP32S3
+    config BOARD_TYPE_LILYGO_T_EMBED_CC1101
+        bool "LILYGO T-Embed CC1101"
+        depends on IDF_TARGET_ESP32S3
+
     config BOARD_TYPE_WAVESHARE_ESP32_S3_TOUCH_LCD_1_46
         bool "Waveshare ESP32-S3-Touch-LCD-1.46"
         depends on IDF_TARGET_ESP32S3
