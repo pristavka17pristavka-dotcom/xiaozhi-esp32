@@ -1,0 +1,18 @@
+name: Build T-Embed Only
+on: [workflow_dispatch]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: espressif/idf:v5.4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Firmware
+        run: |
+          python3 scripts/release.py lilygo-t-embed-cc1101
+      - name: Upload Binary
+        uses: actions/upload-artifact@v4
+        with:
+          name: tembed-xiaozhi-bin
+          path: releases/*.zip
