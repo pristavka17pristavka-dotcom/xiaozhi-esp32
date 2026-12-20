@@ -972,6 +972,12 @@ elseif(CONFIG_BOARD_TYPE_LC_S3_WIFI_1_54TFT)
     set(BUILTIN_TEXT_FONT font_noto_sans_basic_20_4)
     set(BUILTIN_ICON_FONT font_material_symbols_20_4)
     set(DEFAULT_EMOJI_COLLECTION noto-color-emoji_64)
+    elseif(CONFIG_BOARD_TYPE_LILYGO_T_EMBED_CC1101)
+    set(BOARD_DIR "lilygo-t-embed-cc1101")
+    set(BUILTIN_TEXT_FONT font_noto_sans_basic_14_1)
+    set(BUILTIN_ICON_FONT font_material_symbols_14_1)
+    set(DEFAULT_EMOJI_COLLECTION noto-color-emoji_64)
+
 endif()
 
 if(NOT BOARD_DIR AND NOT CMAKE_BUILD_EARLY_EXPANSION)
@@ -1360,11 +1366,7 @@ if(CONFIG_BOARD_TYPE_ESP_VOCAT OR CONFIG_BOARD_TYPE_CYBERAI_VOCAT_V2_0 OR CONFIG
     else()
         message(WARNING "esp_emote_assets component not found; ESP-VoCat custom emotes will be skipped")
     endif()
-    elseif(CONFIG_BOARD_TYPE_LILYGO_T_EMBED_CC1101)
-    set(BOARD_DIR "lilygo-t-embed-cc1101")
-    set(BUILTIN_TEXT_FONT font_noto_sans_basic_14_1)
-    set(BUILTIN_ICON_FONT font_material_symbols_14_1)
-    set(DEFAULT_EMOJI_COLLECTION noto-color-emoji_64)
+    
 
 endif()
 
