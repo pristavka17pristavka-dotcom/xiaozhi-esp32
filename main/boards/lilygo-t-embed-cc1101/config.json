@@ -1,5 +1,6 @@
 {
     "target": "esp32s3",
+    "type": "lilygo-t-embed-cc1101",
     "builds": [
         {
             "name": "lilygo-t-embed-cc1101",
