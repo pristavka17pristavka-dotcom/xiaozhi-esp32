@@ -5,7 +5,9 @@
         {
             "name": "lilygo-t-embed-cc1101",
             "sdkconfig_append": [
-                "CONFIG_BOARD_TYPE_LILYGO_T_EMBED_CC1101=y"
+                "CONFIG_BOARD_TYPE_LILYGO_T_EMBED_CC1101=y",
+                "CONFIG_MBEDTLS_CERTIFICATE_BUNDLE=y",
+                "CONFIG_MBEDTLS_CERTIFICATE_BUNDLE_DEFAULT_FULL=y"
             ]
         }
     ]
